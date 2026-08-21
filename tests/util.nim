@@ -7,4 +7,5 @@ template stest*(name: string, body: untyped): untyped =
     # cleanup
     body
     wipeSchema()
-    type NotCompilable* = object of CatchableError
+
+type NotCompilable* = object of CatchableError

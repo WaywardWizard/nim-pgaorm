@@ -46,10 +46,12 @@ template runIfCompiles(body: untyped) =
   ## This can be used for unittesting like;
   ## expect NotCompilable, runIfCompiles:
   ##   block
+  {.warning[UnreachableCode]: off.}
   when compiles(body):
     body
   else:
     raise NotCompilable.newException("Compilation failed, likely because an exception was raised during macro expansion")
+  {.warning[UnreachableCode]: on.}
 
 suite "Primary Key":
   stest "Model no UUID":

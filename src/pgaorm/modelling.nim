@@ -11,7 +11,8 @@ import std/[macros, tables, strutils, sequtils, strformat, hashes, sets, sugar, 
 import fusion/matching
 #import src/fusion/[matching, astdsl]
 
-import pgaorm/[typeconversion, macrohelp, util, pragmas, exceptions]
+import pgaorm/[typeconversion, pragmas, exceptions]
+import pgaorm/util/[macrohelp,util]
 export pragmas
 import graphalg
 import datastructures
